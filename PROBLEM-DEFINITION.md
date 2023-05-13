@@ -18,3 +18,8 @@ _Design a **SemiAutomatic Sorting Machine** Which Is Able to **Sort Paper,Plasti
 |_12_|_Do you want to maintain machine by yourself ?_|_Yes_|![](https://static.vecteezy.com/system/resources/thumbnails/001/200/261/small/check.png)|
 |_13_|_What type of technology do you want us to proceed with ?_|_Conveyer Belt Technology_|![](https://static.vecteezy.com/system/resources/thumbnails/001/200/261/small/check.png)|
 |_14_|_How durable motor do you want us to implement ?_|_Minimum 4 Years_|||![](https://static.vecteezy.com/system/resources/thumbnails/001/200/261/small/check.png)|
+
+## IDENTIFYING CLIENT OBJECTIVES :
+
+|_**SL NO**_|**_OBJECTIVES_**|
+|-----|----------|
