@@ -1,4 +1,4 @@
-# _**AURA SORTERS !**_
+# _**ABOUT AURA SORTERS !**_
 
 **_Following are the members of Team C10_**
 
